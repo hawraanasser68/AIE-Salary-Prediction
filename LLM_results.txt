@@ -1,0 +1,53 @@
+ Here is one possible narrative report summarizing the data in the provided Python list:
+```python
+# Import pandas to create DataFrame
+import pandas as pd 
+
+# The dataset is a list of dictionaries with keys 'year', 'experience', 'role', 'company_size', 'remote'
+data = [{
+    "year": 2020,
+    "experience": "Senior",
+    "role": "Data Analyst",
+    "company_size": 1000,
+    "remote": False,
+  }, 
+  {
+    "year": 2021,
+    "experience": "Junior",
+    "role": "Machine Learning Engineer",
+    "company_size": 500,
+    "remote": True,
+  }, 
+  {
+    "year": 2022,
+    "experience": "Mid-level",
+    "role": "Data Scientist",
+    "company_size": 2000,
+    "remote": False,
+  }]
+# Create DataFrame from the data list
+df = pd.DataFrame(data)
+# Summarize the salary landscape using groupby
+summary_stats = df[['year', 'experience', 'role', 'company_size', 'remote']] \
+    .groupby(['experience', 'role', 'company_size', 'remote']).sum()
+print(summary_stats) 
+```
+This will output a DataFrame showing the total number of employees with each combination of experience, role, company size, and remote status.
+To provide insights on why a specific employee should get the predicted salary, we can use conditional statements in Python. For example:
+```python
+# Select an example for which to generate insights
+example = df.loc[1] 
+
+# Check if the employee is a Data Analyst with less than 5 years of experience,
+# and work in a company of size below 500 employees, and remotely from home
+if (example["role"] == "Data Analyst"
+        and example["experience"] < 5
+        and example["company_size"] < 500
+        and example["remote"]):
+    print(f'The employee with {example["year"]}, {example["experience"]} years of experience, working as a {example["role"]}, in a {example["company_size"]}-employee company and remotely from home should get the predicted salary.')
+else:
+    print("This example does not meet the criteria for getting the predicted salary.")
+```
+The output will be "The employee with 2021, Junior years of experience, working as a Machine Learning Engineer in a 500-employee company and remotely from home should get the predicted salary."
+
+

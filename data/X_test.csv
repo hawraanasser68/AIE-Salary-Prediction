@@ -1,0 +1,123 @@
+work_year,experience_level,employment_type,job_title,employee_residence,remote_ratio,company_location,company_size
+2022,SE,FT,Data Engineer,US,100,US,M
+2022,SE,FT,Data Engineer,US,100,US,M
+2021,MI,FT,BI Data Analyst,US,100,US,M
+2021,MI,CT,ML Engineer,US,100,US,L
+2021,MI,FT,Data Engineer,RO,0,US,L
+2022,MI,FT,Machine Learning Scientist,US,50,US,M
+2020,EN,FT,Data Scientist,FR,0,FR,S
+2021,EN,FT,Data Scientist,FR,50,FR,M
+2022,MI,FT,Data Engineer,GR,100,GR,M
+2021,EN,FT,Data Analyst,FR,50,FR,M
+2020,MI,FT,Data Scientist,FR,50,LU,S
+2022,SE,FT,Data Engineer,US,100,US,M
+2022,SE,FT,Data Engineer,US,100,US,M
+2021,MI,FT,Machine Learning Engineer,SI,50,SI,L
+2020,SE,FT,Principal Data Scientist,DE,100,DE,M
+2022,SE,FT,Data Engineer,US,100,US,M
+2020,MI,FT,Data Engineering Manager,DE,100,DE,S
+2021,MI,FT,Data Engineer,US,100,US,L
+2021,EN,FT,Data Engineer,IN,100,IN,L
+2022,SE,FT,Data Analytics Manager,US,100,US,M
+2020,SE,FT,Big Data Engineer,GB,50,GB,M
+2021,MI,FL,Machine Learning Scientist,PK,50,PK,M
+2022,SE,FT,Data Engineer,US,100,US,M
+2021,MI,FT,Data Scientist,US,100,US,L
+2021,MI,FT,Big Data Engineer,MD,0,MD,S
+2021,MI,FT,ML Engineer,JP,50,JP,S
+2022,SE,FT,Data Engineer,US,0,US,M
+2021,MI,FT,Data Scientist,US,50,US,L
+2022,SE,FT,Data Analyst,US,100,US,M
+2022,MI,FT,Data Engineer,GB,100,GB,M
+2021,EN,FT,Research Scientist,GB,50,GB,L
+2022,SE,FT,Data Analyst,US,100,US,M
+2022,SE,FT,Machine Learning Developer,CA,100,CA,M
+2022,EN,FT,Computer Vision Engineer,PT,100,LU,M
+2021,MI,FT,Research Scientist,FR,50,FR,S
+2022,SE,FT,Data Analyst,US,100,US,M
+2022,MI,FT,Data Scientist,US,100,US,M
+2022,SE,FT,Data Analyst,CA,100,CA,M
+2021,EN,FT,AI Scientist,IN,100,AS,S
+2022,SE,FT,Data Scientist,GB,0,GB,M
+2022,SE,FT,Data Scientist,US,100,US,M
+2022,SE,FT,Data Scientist,US,100,US,M
+2020,SE,FT,Machine Learning Manager,CA,50,CA,L
+2022,SE,FT,Machine Learning Engineer,IE,100,IE,S
+2022,SE,FT,Data Analyst,US,100,US,M
+2020,MI,FT,Lead Data Scientist,AE,0,AE,L
+2021,MI,FL,Data Engineer,IT,0,US,L
+2021,MI,FT,Data Engineer,US,100,US,L
+2022,MI,FT,Machine Learning Engineer,GB,0,GB,M
+2022,SE,FT,Data Scientist,US,100,US,L
+2022,SE,FT,Data Analyst,US,100,US,M
+2021,MI,FT,Data Scientist,MX,0,MX,S
+2022,MI,FT,Data Engineer,US,0,US,M
+2022,SE,FT,Data Analyst,US,100,US,M
+2022,SE,FT,Data Engineer,US,100,US,M
+2022,SE,FT,Data Analyst,US,100,US,M
+2021,SE,FT,Data Analytics Manager,US,100,US,M
+2021,EX,FT,Director of Data Science,DE,0,DE,L
+2021,EN,FT,Data Scientist,VN,0,VN,M
+2021,SE,FT,Machine Learning Engineer,BE,50,BE,M
+2022,MI,FT,Machine Learning Scientist,US,100,US,L
+2021,EN,FT,BI Data Analyst,KE,100,KE,S
+2021,MI,PT,3D Computer Vision Researcher,IN,50,IN,M
+2020,SE,FT,Data Scientist,US,100,US,L
+2021,SE,FT,Data Specialist,US,100,US,L
+2022,MI,FT,Data Engineer,US,0,US,M
+2021,SE,FT,Machine Learning Engineer,DE,50,DE,L
+2022,MI,FT,Data Analyst,GB,0,GB,M
+2022,SE,FT,Data Analyst,CA,100,CA,M
+2021,MI,FT,Applied Data Scientist,GB,50,CA,L
+2021,SE,FT,AI Scientist,ES,100,ES,L
+2022,MI,FT,Data Scientist,CH,0,CH,L
+2020,SE,FT,Lead Data Scientist,US,100,US,S
+2021,EN,FT,Data Analyst,US,100,US,S
+2021,SE,FT,Data Science Engineer,CA,50,CA,L
+2021,SE,FT,ML Engineer,US,100,US,S
+2021,SE,FT,Data Engineer,RO,50,GB,S
+2021,SE,FT,Head of Data,SI,100,SI,L
+2021,MI,FT,Data Scientist,US,0,US,L
+2021,SE,FT,Data Scientist,FR,50,FR,M
+2021,SE,FT,Data Engineer,US,100,US,L
+2022,EN,FT,Data Engineer,US,100,US,M
+2021,MI,FT,Data Analyst,US,100,US,M
+2022,MI,FT,Data Analyst,GR,100,GR,M
+2022,EX,FT,Analytics Engineer,US,100,US,M
+2021,EX,FT,BI Data Analyst,IN,100,US,L
+2020,EN,FT,Machine Learning Engineer,US,100,US,S
+2022,SE,FT,Data Engineer,US,100,US,L
+2021,MI,FT,Data Scientist,US,50,US,L
+2021,SE,FT,Data Analyst,DE,50,DE,L
+2021,MI,FT,Data Scientist,CL,100,CL,L
+2022,MI,PT,Data Engineer,DE,50,DE,L
+2022,MI,FT,Data Scientist,US,100,US,M
+2020,MI,FT,Data Engineer,US,100,US,L
+2022,SE,FT,Data Engineer,US,0,US,M
+2022,EN,FT,Data Engineer,PK,100,DE,M
+2021,EN,FT,Research Scientist,JE,0,CN,L
+2022,MI,FT,ETL Developer,GR,0,GR,M
+2020,MI,FT,Data Scientist,IN,0,IN,L
+2022,SE,FT,Data Engineer,US,100,US,M
+2021,MI,FT,Machine Learning Engineer,ES,100,ES,S
+2021,SE,FT,Marketing Data Analyst,GR,100,DK,L
+2021,SE,FT,Data Analytics Manager,US,0,US,L
+2022,EX,FT,Data Engineer,US,100,US,M
+2022,SE,FT,Data Analyst,US,100,US,M
+2021,EN,FT,Data Analyst,US,100,US,M
+2022,SE,FT,Data Analyst,US,100,US,M
+2022,SE,FT,Data Architect,US,100,US,M
+2022,SE,FT,Data Analyst,US,100,US,M
+2021,MI,FT,Data Scientist,DE,50,DE,L
+2022,MI,FT,Data Analyst,GB,100,GB,M
+2021,MI,FT,Data Engineer,TR,0,TR,M
+2021,SE,FT,Data Engineering Manager,US,100,US,L
+2022,SE,FT,Data Scientist,US,100,US,M
+2021,EN,FT,Data Science Consultant,DE,50,DE,L
+2022,MI,FT,Data Analyst,ES,100,ES,M
+2021,MI,FT,Data Engineer,TR,100,TR,M
+2021,SE,FT,Principal Data Analyst,US,100,US,M
+2022,SE,FT,Data Scientist,US,100,US,M
+2022,MI,FT,Machine Learning Engineer,US,100,US,S
+2022,SE,FT,Data Analyst,US,100,US,M
+2021,MI,FT,Head of Data Science,US,0,US,S
